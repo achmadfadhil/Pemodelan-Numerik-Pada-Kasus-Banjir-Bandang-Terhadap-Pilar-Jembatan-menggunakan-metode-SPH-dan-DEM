@@ -16,4 +16,5 @@ Buka terminal di folder utama proyek, lalu jalankan:
 ```bash
 python SIMULASI_BANJIR_BANDANG_SPH_DEM.py
 ```
+
 ![Animasi simulasi banjir bandang](Hasil_Simulasi/animasi_simulasi.gif)
