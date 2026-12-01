@@ -11,6 +11,7 @@ Proyek ini memodelkan aliran banjir bandang yang membawa batuan menuju pilar jem
 
 ## Animasi simulasi
 ![Animasi simulasi banjir bandang](Hasil_Simulasi/JUMLAH_BATUAN_12/animasi_simulasi.gif)
+![Animasi simulasi banjir bandang](Hasil_Simulasi/pilar_terguling/animasi_simulasi.gif)
 ## Cara menjalankan
 
 Buka terminal di folder utama proyek, lalu jalankan:
