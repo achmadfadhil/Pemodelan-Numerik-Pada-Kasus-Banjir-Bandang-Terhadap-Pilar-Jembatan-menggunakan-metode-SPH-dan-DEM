@@ -9,6 +9,8 @@ Proyek ini memodelkan aliran banjir bandang yang membawa batuan menuju pilar jem
 - [`SIMULASI_BANJIR_BANDANG_SPH_DEM.py`](SIMULASI_BANJIR_BANDANG_SPH_DEM.py) — skrip utama simulasi.
 - [`Hasil_Simulasi/`](Hasil_Simulasi/) — visualisasi dan keluaran simulasi yang sudah diunggah.
 
+## Animasi simulasi
+![Animasi simulasi banjir bandang](Hasil_Simulasi/animasi_simulasi.gif)
 ## Cara menjalankan
 
 Buka terminal di folder utama proyek, lalu jalankan:
@@ -17,4 +19,4 @@ Buka terminal di folder utama proyek, lalu jalankan:
 python SIMULASI_BANJIR_BANDANG_SPH_DEM.py
 ```
 
-![Animasi simulasi banjir bandang](Hasil_Simulasi/animasi_simulasi.gif)
+
