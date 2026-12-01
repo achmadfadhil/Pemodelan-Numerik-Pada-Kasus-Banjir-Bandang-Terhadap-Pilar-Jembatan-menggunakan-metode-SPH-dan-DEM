@@ -1,0 +1,37 @@
+{
+  "N": 12,
+  "H0_m": 0.9,
+  "dp_m": 0.05,
+  "t_akhir_s": 2.9999999999999933,
+  "radius_m": 0.055,
+  "rho_batuan": 2550.0,
+  "rho_pilar": 600.0,
+  "kapasitas_kNm_m": 0.1,
+  "eksklusi": true,
+  "pilar_kaku": false,
+  "domain_m": [
+    3.6,
+    1.8
+  ],
+  "reservoir_m": 1.0,
+  "pilar_m": [
+    2.2,
+    0.3,
+    0.55
+  ],
+  "KN": 1000000.0,
+  "E": 0.55,
+  "MU": 0.45,
+  "CD": 1.0,
+  "K_ROT": 20000.0,
+  "ZETA": 0.12,
+  "G": 9.81,
+  "RHO0": 1000.0,
+  "C0": 40.0,
+  "ALPHA": 0.2,
+  "FRAME_DT": 0.025,
+  "gaya_puncak_kN_m": 7.756950010769441,
+  "momen_abs_puncak_kNm_m": 0.623134766581398,
+  "rotasi_max_deg": 90.0,
+  "t_putus_s": 0.4800125095183781
+}
